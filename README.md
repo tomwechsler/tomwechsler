@@ -41,6 +41,7 @@ Je nach Bedarf biete ich Online-Workshops, persönliches Coaching sowie Beratung
 - Microsoft 365 Certified: Administrator Expert
 - Certified NIST CSF 2.0 Lead Implementer und Lead Auditor
 - Certified NIST AI RMF Architect
+- Certified ISO 27001 Lead Implementer
 - Certified ISO 42001 Lead Implementer und Lead Auditor
 - Certified ISO 31000 Internal Controls Risk Analyst (CICRA)
 
