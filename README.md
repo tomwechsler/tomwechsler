@@ -45,6 +45,7 @@ Je nach Bedarf biete ich Online-Workshops, persönliches Coaching sowie Beratung
 - Certified ISO 27001 Internal Controls Architect (CICA)
 - Certified ISO 42001 Lead Implementer und Lead Auditor
 - Certified ISO 31000 Internal Controls Risk Analyst (CICRA)
+- Linux: LPIC-1, LPIC-2 und LPIC-3, SUSE Certified Linux Administrator, Red Hat Certified System Administrator (RHCSA), Linux Foundation Certified IT Associate (LFCA)
 
 ## Kontakt
 
