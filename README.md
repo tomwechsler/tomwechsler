@@ -7,10 +7,10 @@ Ich unterstütze Organisationen in Deutschland, der Schweiz und Österreich dabe
 
 Viele Unternehmen wissen, dass Cybersecurity wichtig ist – aber nicht, wo sie anfangen sollen. Das [Active Cyber Program (ACP)](https://github.com/tomwechsler/active-cyber-program) soll diesen Einstieg erleichtern. Es bietet klare Fragen, ein verständliches Resultat und eine Grundlage, um nächste Schritte zu planen. Das Framework umfasst 74 Prüfpunkte in 11 Themenbereichen.
 
-Ich habe ACP aus Leidenschaft für das Thema entwickelt und pflege es weiter. Für einen ersten Überblick können Organisationen die [kostenlose ACP-Web-App](https://acp.videotrainer.ch/) ohne Anmeldung nutzen. Die Eingaben bleiben im Browser und werden nicht gespeichert. Eine Selbstbewertung bietet Orientierung und eine Gesprächsgrundlage, ist aber keine unabhängige Prüfung.
+Ich habe ACP aus Leidenschaft für das Thema entwickelt und pflege es weiter. Für einen ersten Überblick können Organisationen die [kostenlose ACP-Web-App](https://www.active-cyber-program.ch/) ohne Anmeldung nutzen. Die Eingaben bleiben im Browser und werden nicht gespeichert. Eine Selbstbewertung bietet Orientierung und eine Gesprächsgrundlage, ist aber keine unabhängige Prüfung.
 
 <p align="center">
-  <a href="https://acp.videotrainer.ch/">
+  <a href="https://www.active-cyber-program.ch/">
     <img src="https://raw.githubusercontent.com/tomwechsler/tomwechsler/main/acp.png"
          alt="Active Cyber Program: Cloud und Cybersecurity verstehen und anwenden"
          width="500">
