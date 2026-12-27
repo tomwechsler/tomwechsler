@@ -50,5 +50,5 @@ Je nach Bedarf biete ich Online-Workshops, persönliches Coaching sowie Beratung
 ## Kontakt
 
 [LinkedIn](https://www.linkedin.com/in/tom-wechsler) ·
-[Active Cyber Program](https://acp.videotrainer.ch/) ·
+[Active Cyber Program](https://www.active-cyber-program.ch/) ·
 [training@videotrainer.ch](mailto:training@videotrainer.ch)
