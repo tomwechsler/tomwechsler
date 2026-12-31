@@ -32,6 +32,7 @@ Je nach Bedarf biete ich Online-Workshops, persönliches Coaching sowie Beratung
 
 ## Ausgewählte Zertifizierungen
 
+- ICT-System- und Netzwerktechniker mit eidgenössischem Fachausweis
 - ISC2 CISSP und CCSP
 - CompTIA SecurityX (früher CASP+)
 - Cloud Security Alliance Certificate of Cloud Security Knowledge (CCSK)
